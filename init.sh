@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Change to the directory where the script is located
+cd "$(dirname "$0")" || exit 1
+
 # Function to check if a command exists
 check_command() {
   if ! command -v "$1" &> /dev/null; then
