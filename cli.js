@@ -275,7 +275,7 @@ async function main(){
   });
 
   // ---------- Bundle ----------
-  const bundle="(async()=>{\n"+statuses.filter(s=>s.status==="OK").map(s=>s.content).join(";\n")+"\n})();\n";
+  const bundle="(async()=>{\n"+statuses.filter(s=>s.status==="OK").map(s=>s.content).join("\n")+"\n})();\n";
   await fs.writeFile(config.outFile,bundle,"utf8");
   console.log(`${colors.green}Bundle written:${colors.reset} ${config.outFile}`);
 
